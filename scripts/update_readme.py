@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Refresh the open-source table in README.md / README.en.md from the GitHub API.
+"""Refresh the open-source table in README.md / README.zh-CN.md from the GitHub API.
 
-Prose lives in data/upstream.json; only the numbers (stars, merged counts) come
-from the API, so editing wording never means touching this script.
+Prose lives in data/upstream.json; only the numbers (stars, merged/open counts)
+come from the API, so editing wording never means touching this script.
 
 Usage:
     GITHUB_TOKEN=... python scripts/update_readme.py [--check]
@@ -48,7 +48,9 @@ def request(url: str) -> dict:
         except urllib.error.HTTPError as exc:
             # Search API secondary rate limits answer 403/422; back off and retry.
             if exc.code in (403, 422, 429) and attempt < 3:
-                time.sleep(5 * (attempt + 1))
+                retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                delay = int(retry_after) if retry_after and retry_after.isdigit() else 5 * (attempt + 1)
+                time.sleep(delay)
                 continue
             raise
     raise RuntimeError(f"giving up on {url}")
@@ -65,6 +67,22 @@ def format_stars(count: int) -> str:
     if count >= 1_000:
         return f"{count / 1000:.1f}k"
     return str(count)
+
+
+def format_status(counts: dict[str, int], status_cfg: dict[str, str]) -> str | None:
+    if counts["merged"] > 0:
+        return status_cfg["merged"].format(merged=counts["merged"])
+
+    parts: list[str] = []
+    if counts["prs"] > 0:
+        key = "pr_one" if counts["prs"] == 1 else "pr_many"
+        parts.append(status_cfg[key].format(n=counts["prs"]))
+    if counts["issues"] > 0:
+        key = "issue_one" if counts["issues"] == 1 else "issue_many"
+        parts.append(status_cfg[key].format(n=counts["issues"]))
+    if not parts:
+        return None
+    return status_cfg["review"].format(parts=status_cfg["join"].join(parts))
 
 
 def replace_marked(text: str, marker: str, body: str) -> str:
@@ -93,13 +111,24 @@ def main() -> int:
         merged = search_count(f"repo:{repo} author:{user} is:pr is:merged")
         total_merged += merged
 
-        counts = {"merged": merged}
-        if entry["mode"] == "in_review":
+        counts = {"merged": merged, "prs": 0, "issues": 0}
+        if merged == 0:
             counts["prs"] = search_count(f"repo:{repo} author:{user} is:pr is:open")
             counts["issues"] = search_count(f"repo:{repo} author:{user} is:issue is:open")
 
         rows.append({"entry": entry, "stars": stars, "counts": counts})
-        print(f"{repo}: {stars}★, merged={merged}", file=sys.stderr)
+        if merged > 0:
+            print(f"{repo}: {stars}★, merged={merged}", file=sys.stderr)
+        else:
+            print(
+                f"{repo}: {stars}★, open_prs={counts['prs']}, open_issues={counts['issues']}",
+                file=sys.stderr,
+            )
+
+    # Keep merged repos ahead of in-review repos while preserving config order within each group.
+    ordered_rows = [r for r in rows if r["counts"]["merged"] > 0] + [
+        r for r in rows if r["counts"]["merged"] == 0
+    ]
 
     changed = False
     for lang, meta in config["i18n"].items():
@@ -107,15 +136,17 @@ def main() -> int:
         original = path.read_text(encoding="utf-8")
 
         lines = []
-        for row in rows:
+        for row in ordered_rows:
             entry, counts = row["entry"], row["counts"]
-            template = meta["review_row"] if entry["mode"] == "in_review" else meta["merged_row"]
+            status = format_status(counts, meta["status"])
+            if status is None:
+                continue
             lines.append(
-                template.format(
+                meta["row"].format(
                     repo=entry["repo"],
                     stars=row["stars"],
+                    status=status,
                     short=entry["short"][lang],
-                    **counts,
                 )
             )
 

@@ -2,50 +2,83 @@
   "user": "ChenCJ-io",
   "repos": [
     {
-      "repo": "modelscope/evalscope",
-      "mode": "merged",
+      "repo": "pingdotgg/t3code",
       "short": {
-        "zh": "tool-call 参数 schema 校验 · 沙箱 stdin 隔离 · 失败落 agent trace",
-        "en": "tool-call argument schema validation · sandbox stdin isolation · failures recorded on the agent trace"
+        "en": "worktree restore before queued sends · idempotent steer replay after turn completion · MCP retry contract",
+        "zh": "入队发送前恢复缺失 worktree · 轮次结束后幂等重放 steer · MCP 重试契约"
+      }
+    },
+    {
+      "repo": "modelscope/evalscope",
+      "short": {
+        "en": "tool-call argument schema validation · sandbox stdin isolation · failures recorded on the agent trace",
+        "zh": "tool-call 参数 schema 校验 · 沙箱 stdin 隔离 · 失败落 agent trace"
       }
     },
     {
       "repo": "latitude-dev/latitude-llm",
-      "mode": "merged",
       "short": {
-        "zh": "派发回执关联真正启动的 run · MCP input schema",
-        "en": "linking a dispatch record to the run it actually started · MCP input schemas"
+        "en": "linking a dispatch record to the run it actually started · MCP input schemas · version-bounded model-pricing fallback",
+        "zh": "派发回执关联真正启动的 run · MCP input schema · 模型计价前缀回退的版本边界"
       }
     },
     {
       "repo": "juejin-cn/juejin-usage",
-      "mode": "merged",
       "short": {
-        "zh": "增量读取的项目归属与重复计数 · 缓存计价 · CI 双平台矩阵",
-        "en": "project attribution and double counting across incremental reads · cache pricing · dual-platform CI"
+        "en": "project attribution, bucket aggregation, and double counting across incremental sync · cache pricing · dual-platform CI",
+        "zh": "增量同步的项目归属、时段汇总与重复计数 · 缓存计价 · CI 双平台矩阵"
+      }
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "short": {
+        "en": "fail-closed domain filtering for non-HTTP and malformed existing pages",
+        "zh": "域名过滤下非 HTTP 与畸形已有页面的 fail-closed 隔离"
       }
     },
     {
       "repo": "agno-agi/agno",
-      "mode": "in_review",
       "short": {
-        "zh": "生产中定位的 session_state 漂移 · tool_call 参数消毒 · offload 结果有界读取",
-        "en": "found in production: `session_state` drift · tool-call argument sanitizing · bounded reads from offloaded results"
+        "en": "found in production: `session_state` drift · tool-call argument sanitizing · bounded reads from offloaded results",
+        "zh": "生产中定位的 session_state 漂移 · tool_call 参数消毒 · offload 结果有界读取"
+      }
+    },
+    {
+      "repo": "harbor-framework/harbor",
+      "short": {
+        "en": "preserve host-written agent logs on resumed multi-step trials",
+        "zh": "多步续跑 trial 下载容器日志时保留宿主机 agent 日志"
       }
     }
   ],
   "i18n": {
-    "zh": {
-      "file": "README.md",
-      "merged_row": "- **[{repo}](https://github.com/{repo})** · {stars}★ · **{merged} merged**<br><sub>{short}</sub>",
-      "review_row": "- **[{repo}](https://github.com/{repo})** · {stars}★ · **{prs} PR + {issues} issue 评审中**<br><sub>{short}</sub>",
-      "intro": "**{total} 个已合入上游的 PR**，集中在契约防御、可观测关联、增量数据一致性三个主题。"
-    },
     "en": {
-      "file": "README.en.md",
-      "merged_row": "- **[{repo}](https://github.com/{repo})** · {stars}★ · **{merged} merged**<br><sub>{short}</sub>",
-      "review_row": "- **[{repo}](https://github.com/{repo})** · {stars}★ · **{prs} PRs + {issues} issues in review**<br><sub>{short}</sub>",
-      "intro": "**{total} merged upstream PRs**, clustered around contract defense, correlatable observability, and incremental-data consistency."
+      "file": "README.md",
+      "row": "- **[{repo}](https://github.com/{repo})** · {stars}★ · **{status}**<br><sub>{short}</sub>",
+      "status": {
+        "merged": "{merged} merged",
+        "review": "{parts} in review",
+        "pr_one": "{n} PR",
+        "pr_many": "{n} PRs",
+        "issue_one": "{n} issue",
+        "issue_many": "{n} issues",
+        "join": " + "
+      },
+      "intro": "**{total} merged upstream PRs**, clustered around contract defense, execution reliability, correlatable observability, and incremental-data consistency."
+    },
+    "zh": {
+      "file": "README.zh-CN.md",
+      "row": "- **[{repo}](https://github.com/{repo})** · {stars}★ · **{status}**<br><sub>{short}</sub>",
+      "status": {
+        "merged": "{merged} merged",
+        "review": "{parts} 评审中",
+        "pr_one": "{n} PR",
+        "pr_many": "{n} PR",
+        "issue_one": "{n} issue",
+        "issue_many": "{n} issue",
+        "join": " + "
+      },
+      "intro": "**{total} 个已合入上游的 PR**，集中在契约防御、执行可靠性、可观测关联、增量数据一致性。"
     }
   }
 }

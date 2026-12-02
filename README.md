@@ -1,33 +1,37 @@
-<h3 align="center">Hi there 👋 我是 CCJ</h3>
+<h3 align="center">Hi there 👋 I'm CCJ</h3>
 
 <p align="center">
-  AI Agent 工程师 · 坐标厦门 · <a href="mailto:2503693261@qq.com">2503693261@qq.com</a> · <a href="./README.en.md">English</a>
+  AI Agent Engineer · Xiamen, China · <a href="mailto:2503693261@qq.com">2503693261@qq.com</a> · <a href="./README.zh-CN.md">中文</a>
 </p>
 
 ---
 
-- 🏗️ **主攻方向** — 意图路由与能力门禁、工具契约与版本治理、全链路可观测性、评测闭环与发版门禁
-- 🧩 **Agent Harness** — agent loop、tool use、context engineering、Skill 与 MCP 生态；日常以 Claude Code / Codex 为主力 coding agent
-- 🔍 **关注点** — Agent 上线后的行为稳定性：模型 / 提示词 / 工具 / 上下文变更下的回归可验证性
-- 🌱 **[AgentRig](https://github.com/ChenCJ-io/agentrig)** — MCP 原生的 Agent 回归评测与发布门禁基础设施
-- 🔌 **[Codex Capacity Guard](https://github.com/ChenCJ-io/codex-capacity-guard)** — 容量错误后在同一会话、同一模型续跑的 Codex 插件，不做模型降级
+- 🏗️ **Focus areas** — intent routing & capability gating, tool contracts & version governance, end-to-end observability, evaluation loops & release gating
+- 🧩 **Agent harness** — agent loop, tool use, context engineering, skills and the MCP ecosystem; Claude Code / Codex are my daily drivers
+- 🔍 **What I work on** — post-deployment behavioral stability: verifiable regression under model / prompt / tool / context change
+- 🌱 **[AgentRig](https://github.com/ChenCJ-io/agentrig)** — MCP-native infrastructure for agent regression evaluation and release gating
+- 🔌 **[Codex Capacity Guard](https://github.com/ChenCJ-io/codex-capacity-guard)** — resumes after a capacity error in the same conversation with the same model, never falling back to another one
+- 🛡️ **[ModelTrace Guard Autoswitch](https://github.com/ChenCJ-io/modeltrace-guard-autoswitch)** — Codex plugin that fingerprints the backing model behind CCSwitch routes, pauses on mismatch, and switches the same session only with consent
 
 ---
 
-#### 🌱 开源贡献
+#### 🌱 Open source
 
 <!-- oss-intro:start -->
-**21 个已合入上游的 PR**，集中在契约防御、可观测关联、增量数据一致性三个主题。
+**24 merged upstream PRs**, clustered around contract defense, execution reliability, correlatable observability, and incremental-data consistency.
 <!-- oss-intro:end -->
 
 <!-- oss-table:start -->
-- **[modelscope/evalscope](https://github.com/modelscope/evalscope)** · 3.8k★ · **7 merged**<br><sub>tool-call 参数 schema 校验 · 沙箱 stdin 隔离 · 失败落 agent trace</sub>
-- **[latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)** · 4.8k★ · **3 merged**<br><sub>派发回执关联真正启动的 run · MCP input schema</sub>
-- **[juejin-cn/juejin-usage](https://github.com/juejin-cn/juejin-usage)** · 162★ · **11 merged**<br><sub>增量读取的项目归属与重复计数 · 缓存计价 · CI 双平台矩阵</sub>
-- **[agno-agi/agno](https://github.com/agno-agi/agno)** · 43k★ · **9 PR + 8 issue 评审中**<br><sub>生产中定位的 session_state 漂移 · tool_call 参数消毒 · offload 结果有界读取</sub>
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 86k★ · **3 merged**<br><sub>worktree restore before queued sends · idempotent steer replay after turn completion · MCP retry contract</sub>
+- **[modelscope/evalscope](https://github.com/modelscope/evalscope)** · 3.8k★ · **7 merged**<br><sub>tool-call argument schema validation · sandbox stdin isolation · failures recorded on the agent trace</sub>
+- **[latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)** · 4.8k★ · **3 merged**<br><sub>linking a dispatch record to the run it actually started · MCP input schemas · version-bounded model-pricing fallback</sub>
+- **[juejin-cn/juejin-usage](https://github.com/juejin-cn/juejin-usage)** · 162★ · **11 merged**<br><sub>project attribution, bucket aggregation, and double counting across incremental sync · cache pricing · dual-platform CI</sub>
+- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 55k★ · **1 PR in review**<br><sub>fail-closed domain filtering for non-HTTP and malformed existing pages</sub>
+- **[agno-agi/agno](https://github.com/agno-agi/agno)** · 43k★ · **9 PRs + 8 issues in review**<br><sub>found in production: `session_state` drift · tool-call argument sanitizing · bounded reads from offloaded results</sub>
+- **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 7.6k★ · **1 PR in review**<br><sub>preserve host-written agent logs on resumed multi-step trials</sub>
 <!-- oss-table:end -->
 
-<sub>计数为上游已 merge 的 PR，不含自有仓库；自动更新于 <!-- oss-asof:start -->2026-12-01<!-- oss-asof:end -->。</sub>
+<sub>Counts are PRs merged upstream, excluding my own repos; auto-updated <!-- oss-asof:start -->2026-12-02<!-- oss-asof:end -->.</sub>
 
 ---
 
