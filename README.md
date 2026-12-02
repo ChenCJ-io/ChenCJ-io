@@ -18,20 +18,20 @@
 #### 🌱 Open source
 
 <!-- oss-intro:start -->
-**24 merged upstream PRs**, clustered around contract defense, execution reliability, correlatable observability, and incremental-data consistency.
+**25 merged upstream PRs**, clustered around contract defense, execution reliability, correlatable observability, and incremental-data consistency.
 <!-- oss-intro:end -->
 
 <!-- oss-table:start -->
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 86k★ · **3 merged**<br><sub>worktree restore before queued sends · idempotent steer replay after turn completion · MCP retry contract</sub>
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 87k★ · **4 merged**<br><sub>worktree restore before queued sends · idempotent steer replay after turn completion · MCP retry contract</sub>
 - **[modelscope/evalscope](https://github.com/modelscope/evalscope)** · 3.8k★ · **7 merged**<br><sub>tool-call argument schema validation · sandbox stdin isolation · failures recorded on the agent trace</sub>
 - **[latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)** · 4.8k★ · **3 merged**<br><sub>linking a dispatch record to the run it actually started · MCP input schemas · version-bounded model-pricing fallback</sub>
 - **[juejin-cn/juejin-usage](https://github.com/juejin-cn/juejin-usage)** · 162★ · **11 merged**<br><sub>project attribution, bucket aggregation, and double counting across incremental sync · cache pricing · dual-platform CI</sub>
 - **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 55k★ · **1 PR in review**<br><sub>fail-closed domain filtering for non-HTTP and malformed existing pages</sub>
 - **[agno-agi/agno](https://github.com/agno-agi/agno)** · 43k★ · **9 PRs + 8 issues in review**<br><sub>found in production: `session_state` drift · tool-call argument sanitizing · bounded reads from offloaded results</sub>
-- **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 7.6k★ · **1 PR in review**<br><sub>preserve host-written agent logs on resumed multi-step trials</sub>
+- **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 7.7k★ · **1 PR in review**<br><sub>preserve host-written agent logs on resumed multi-step trials</sub>
 <!-- oss-table:end -->
 
-<sub>Counts are PRs merged upstream, excluding my own repos; auto-updated <!-- oss-asof:start -->2026-12-02<!-- oss-asof:end -->.</sub>
+<sub>Counts are PRs merged upstream, excluding my own repos; auto-updated <!-- oss-asof:start -->2026-12-03<!-- oss-asof:end -->.</sub>
 
 ---
 
