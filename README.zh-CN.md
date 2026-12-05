@@ -22,16 +22,16 @@
 <!-- oss-intro:end -->
 
 <!-- oss-table:start -->
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 89k★ · **4 merged**<br><sub>入队发送前恢复缺失 worktree · 轮次结束后幂等重放 steer · MCP 重试契约</sub>
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 90k★ · **4 merged**<br><sub>入队发送前恢复缺失 worktree · 轮次结束后幂等重放 steer · MCP 重试契约</sub>
 - **[modelscope/evalscope](https://github.com/modelscope/evalscope)** · 3.8k★ · **7 merged**<br><sub>tool-call 参数 schema 校验 · 沙箱 stdin 隔离 · 失败落 agent trace</sub>
 - **[latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)** · 4.8k★ · **3 merged**<br><sub>派发回执关联真正启动的 run · MCP input schema · 模型计价前缀回退的版本边界</sub>
 - **[juejin-cn/juejin-usage](https://github.com/juejin-cn/juejin-usage)** · 162★ · **11 merged**<br><sub>增量同步的项目归属、时段汇总与重复计数 · 缓存计价 · CI 双平台矩阵</sub>
-- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 55k★ · **1 PR 评审中**<br><sub>域名过滤下非 HTTP 与畸形已有页面的 fail-closed 隔离</sub>
+- **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 56k★ · **1 PR 评审中**<br><sub>域名过滤下非 HTTP 与畸形已有页面的 fail-closed 隔离</sub>
 - **[agno-agi/agno](https://github.com/agno-agi/agno)** · 43k★ · **9 PR + 8 issue 评审中**<br><sub>生产中定位的 session_state 漂移 · tool_call 参数消毒 · offload 结果有界读取</sub>
 - **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 7.7k★ · **1 PR 评审中**<br><sub>多步续跑 trial 下载容器日志时保留宿主机 agent 日志</sub>
 <!-- oss-table:end -->
 
-<sub>计数为上游已 merge 的 PR，不含自有仓库；自动更新于 <!-- oss-asof:start -->2026-12-04<!-- oss-asof:end -->。</sub>
+<sub>计数为上游已 merge 的 PR，不含自有仓库；自动更新于 <!-- oss-asof:start -->2026-12-05<!-- oss-asof:end -->。</sub>
 
 ---
 
