@@ -28,10 +28,10 @@
 - **[juejin-cn/juejin-usage](https://github.com/juejin-cn/juejin-usage)** · 162★ · **11 merged**<br><sub>project attribution, bucket aggregation, and double counting across incremental sync · cache pricing · dual-platform CI</sub>
 - **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** · 56k★ · **1 PR in review**<br><sub>fail-closed domain filtering for non-HTTP and malformed existing pages</sub>
 - **[agno-agi/agno](https://github.com/agno-agi/agno)** · 43k★ · **9 PRs + 8 issues in review**<br><sub>found in production: `session_state` drift · tool-call argument sanitizing · bounded reads from offloaded results</sub>
-- **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 7.7k★ · **1 PR in review**<br><sub>preserve host-written agent logs on resumed multi-step trials</sub>
+- **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 7.8k★ · **1 PR in review**<br><sub>preserve host-written agent logs on resumed multi-step trials</sub>
 <!-- oss-table:end -->
 
-<sub>Counts are PRs merged upstream, excluding my own repos; auto-updated <!-- oss-asof:start -->2026-12-05<!-- oss-asof:end -->.</sub>
+<sub>Counts are PRs merged upstream, excluding my own repos; auto-updated <!-- oss-asof:start -->2026-12-06<!-- oss-asof:end -->.</sub>
 
 ---
 
