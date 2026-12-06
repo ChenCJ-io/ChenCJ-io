@@ -9,6 +9,13 @@
       }
     },
     {
+      "repo": "elie222/rakazo",
+      "short": {
+        "en": "sandboxless tool & prompt gating · OpenRouter custom-model context defaults · in-place chart deduplication",
+        "zh": "无沙箱工具与提示词能力门禁 · OpenRouter 自定义模型上下文默认配额 · 同图重绘原地去重"
+      }
+    },
+    {
       "repo": "modelscope/evalscope",
       "short": {
         "en": "tool-call argument schema validation · sandbox stdin isolation · failures recorded on the agent trace",

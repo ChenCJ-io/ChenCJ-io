@@ -18,11 +18,12 @@
 #### 🌱 开源贡献
 
 <!-- oss-intro:start -->
-**25 个已合入上游的 PR**，集中在契约防御、执行可靠性、可观测关联、增量数据一致性。
+**29 个已合入上游的 PR**，集中在契约防御、执行可靠性、可观测关联、增量数据一致性。
 <!-- oss-intro:end -->
 
 <!-- oss-table:start -->
 - **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 90k★ · **4 merged**<br><sub>入队发送前恢复缺失 worktree · 轮次结束后幂等重放 steer · MCP 重试契约</sub>
+- **[elie222/rakazo](https://github.com/elie222/rakazo)** · 11k★ · **4 merged**<br><sub>无沙箱工具与提示词能力门禁 · OpenRouter 自定义模型上下文默认配额 · 同图重绘原地去重</sub>
 - **[modelscope/evalscope](https://github.com/modelscope/evalscope)** · 3.8k★ · **7 merged**<br><sub>tool-call 参数 schema 校验 · 沙箱 stdin 隔离 · 失败落 agent trace</sub>
 - **[latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)** · 4.8k★ · **3 merged**<br><sub>派发回执关联真正启动的 run · MCP input schema · 模型计价前缀回退的版本边界</sub>
 - **[juejin-cn/juejin-usage](https://github.com/juejin-cn/juejin-usage)** · 162★ · **11 merged**<br><sub>增量同步的项目归属、时段汇总与重复计数 · 缓存计价 · CI 双平台矩阵</sub>

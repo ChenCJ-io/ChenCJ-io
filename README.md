@@ -18,11 +18,12 @@
 #### 🌱 Open source
 
 <!-- oss-intro:start -->
-**25 merged upstream PRs**, clustered around contract defense, execution reliability, correlatable observability, and incremental-data consistency.
+**29 merged upstream PRs**, clustered around contract defense, execution reliability, correlatable observability, and incremental-data consistency.
 <!-- oss-intro:end -->
 
 <!-- oss-table:start -->
 - **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 90k★ · **4 merged**<br><sub>worktree restore before queued sends · idempotent steer replay after turn completion · MCP retry contract</sub>
+- **[elie222/rakazo](https://github.com/elie222/rakazo)** · 11k★ · **4 merged**<br><sub>sandboxless tool & prompt gating · OpenRouter custom-model context defaults · in-place chart deduplication</sub>
 - **[modelscope/evalscope](https://github.com/modelscope/evalscope)** · 3.8k★ · **7 merged**<br><sub>tool-call argument schema validation · sandbox stdin isolation · failures recorded on the agent trace</sub>
 - **[latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)** · 4.8k★ · **3 merged**<br><sub>linking a dispatch record to the run it actually started · MCP input schemas · version-bounded model-pricing fallback</sub>
 - **[juejin-cn/juejin-usage](https://github.com/juejin-cn/juejin-usage)** · 162★ · **11 merged**<br><sub>project attribution, bucket aggregation, and double counting across incremental sync · cache pricing · dual-platform CI</sub>
