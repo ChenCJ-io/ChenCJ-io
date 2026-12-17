@@ -22,7 +22,7 @@
 <!-- oss-intro:end -->
 
 <!-- oss-table:start -->
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 102k★ · **4 merged**<br><sub>worktree restore before queued sends · idempotent steer replay after turn completion · MCP retry contract</sub>
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · 103k★ · **4 merged**<br><sub>worktree restore before queued sends · idempotent steer replay after turn completion · MCP retry contract</sub>
 - **[elie222/rakazo](https://github.com/elie222/rakazo)** · 12k★ · **9 merged**<br><sub>sandboxless tool & prompt gating · OpenRouter custom-model context defaults · in-place chart deduplication</sub>
 - **[modelscope/evalscope](https://github.com/modelscope/evalscope)** · 3.8k★ · **7 merged**<br><sub>tool-call argument schema validation · sandbox stdin isolation · failures recorded on the agent trace</sub>
 - **[latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm)** · 4.8k★ · **3 merged**<br><sub>linking a dispatch record to the run it actually started · MCP input schemas · version-bounded model-pricing fallback</sub>
@@ -32,7 +32,7 @@
 - **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)** · 8.1k★ · **1 PR in review**<br><sub>preserve host-written agent logs on resumed multi-step trials</sub>
 <!-- oss-table:end -->
 
-<sub>Counts are PRs merged upstream, excluding my own repos; auto-updated <!-- oss-asof:start -->2026-12-16<!-- oss-asof:end -->.</sub>
+<sub>Counts are PRs merged upstream, excluding my own repos; auto-updated <!-- oss-asof:start -->2026-12-17<!-- oss-asof:end -->.</sub>
 
 ---
 
